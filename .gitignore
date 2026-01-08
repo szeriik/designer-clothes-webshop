@@ -1,5 +1,6 @@
 # Secrets / config
 config
+config.php
 .env
 
 # Composer
