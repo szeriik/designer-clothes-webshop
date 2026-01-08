@@ -1,0 +1,14 @@
+# Secrets / config
+config
+.env
+
+# Composer
+/vendor/
+
+# Uploads / runtime data (ha van)
+uploads/
+users/
+
+# OS junk
+.DS_Store
+Thumbs.db
